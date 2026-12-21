@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f3">
+  <meta name="description" content="Sidharth S, a data science student and full-stack developer in Trivandrum, India. Selected projects in machine learning, analytics and web development, internship experience and résumé.">
+  <title>Sidharth S — Data Science &amp; Full-Stack Development</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try { if (localStorage.getItem('sidharth.theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dither-wave.css">
+  <script src="site.js" defer></script>
+  <script src="activity.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#intro">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.16c-3.23.7-3.91-1.36-3.91-1.36-.53-1.35-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.38.97.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.46-2.31 1.2-3.12-.12-.3-.52-1.49.11-3.09 0 0 .97-.31 3.19 1.19A11.2 11.2 0 0 1 12 6.28c.99 0 1.97.13 2.9.39 2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.79.12 3.09.74.81 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16l-.01 3.16c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.3 8.3h3.25v10.4H4.3V9.3Zm1.62-5.2a1.89 1.89 0 1 1 0 3.78 1.89 1.89 0 1 1 0-3.78ZM9.7 9.3h3.11v1.42h.04a3.4 3.4 0 0 1 3.07-1.68c3.26 0 3.86 2.14 3.86 4.94v5.72h-3.25v-5.07c0-1.2-.02-2.77-1.68-2.77-1.7 0-1.95 1.32-1.95 2.69v5.15H9.7Z"/></symbol>
+    <symbol id="x-social" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M2 2h6.6l5.1 6.87L19.66 2h2.11l-7.08 8.17L22.9 22h-6.56l-5.68-7.72L3.98 22H1.86l7.8-9.02L2 2Zm3.03 1.56 12.18 16.88h2.72L7.75 3.56Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.1" y="4.2" width="19.8" height="15.6" rx="2.8"/><path d="m3 6 7.9 6.15a1.8 1.8 0 0 0 2.2 0L21 6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.7-8 12-8 12S4 15.7 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9.2 9.2 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2.5M12 20.5V23M1 12h2.5M20.5 12H23M4.2 4.2 6 6m12 12 1.8 1.8M4.2 19.8 6 18M18 6l1.8-1.8"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5ZM13 2v7h7M8 13h8m-8 4h6"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.35M3 12h.35M3 19h.35" stroke-width="2.1"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.25"/><rect x="14" y="3" width="7" height="7" rx="1.25"/><rect x="3" y="14" width="7" height="7" rx="1.25"/><rect x="14" y="14" width="7" height="7" rx="1.25"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.8 4A2.1 2.1 0 0 0 14 3H5a2 2 0 0 0-2 2v9a2.1 2.1 0 0 0 1 1.8"/></symbol>
+  </svg>
+
+  <header>
+    <div class="bar wrap">
+      <nav aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#activity">Activity</a>
+        <a href="#about">About</a>
+        <a href="certificates.html">Certificates</a>
+      </nav>
+      <div class="actions">
+        <button class="theme" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button>
+        <a class="resume" href="Sidharth-S-Resume.pdf" target="_blank" rel="noopener" aria-label="View résumé (PDF)"><svg><use href="#file"/></svg>Résumé</a>
+        <button class="menu" aria-expanded="false" aria-label="Open navigation" aria-controls="small-nav"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+      </div>
+    </div>
+    <nav class="small-nav wrap" id="small-nav" aria-label="More sections" hidden>
+      <a href="#experience">Experience</a><a href="#activity">Activity</a><a href="#about">About</a><a href="certificates.html">Certificates</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="dh-wave" id="intro" aria-labelledby="name">
+      <div class="wave-viewport" aria-hidden="true">
+        <div class="wave-plane">
+          <svg class="dh-wave-art dh-wave-tide dh-wave-tide--slow" viewBox="0 0 1280 620" preserveAspectRatio="xMidYMin slice" fill="none" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="dhw-sea" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+                <stop class="dh-wave-deep" offset="0"/>
+                <stop class="dh-wave-mid" offset=".55"/>
+                <stop class="dh-wave-pale" offset="1"/>
+              </linearGradient>
+              <pattern id="dhw-dots" width="5" height="5" patternUnits="userSpaceOnUse">
+                <rect width="3.6" height="3.6" fill="#fff"/>
+              </pattern>
+              <filter id="dhw-dither" x="-10%" y="-20%" width="120%" height="160%" color-interpolation-filters="sRGB">
+                <feGaussianBlur in="SourceAlpha" stdDeviation="30" result="blur"/>
+                <feTurbulence type="fractalNoise" baseFrequency="0.21" numOctaves="1" seed="11" result="noise"/>
+                <feColorMatrix in="noise" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  1.7 0 0 0 -0.35" result="grain"/>
+                <feComposite in="blur" in2="grain" operator="arithmetic" k1="0" k2="1" k3="1" k4="-1" result="sum"/>
+                <feComponentTransfer in="sum">
+                  <feFuncA type="linear" slope="60" intercept="0"/>
+                </feComponentTransfer>
+              </filter>
+              <filter id="dhw-soft" x="-10%" y="-20%" width="120%" height="160%">
+                <feGaussianBlur stdDeviation="22"/>
+              </filter>
+              <mask id="dhw-grid" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="520">
+                <rect width="1280" height="520" fill="url(#dhw-dots)"/>
+              </mask>
+              <mask id="dhw-sea-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="520" style="mask-type:alpha">
+                <g mask="url(#dhw-grid)">
+                  <path filter="url(#dhw-dither)" fill="#fff" d="M-200 -60H1480V250C1380 215 1150 200 1040 250C960 290 940 330 860 350C700 395 560 400 420 360C280 320 120 300 -200 340Z"/>
+                </g>
+              </mask>
+              <mask id="dhw-foam-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="520" style="mask-type:alpha">
+                <g mask="url(#dhw-grid)">
+                  <path filter="url(#dhw-dither)" fill="#fff" d="M-200 -60H1480V282C1380 247 1150 232 1040 282C960 322 940 362 860 382C700 427 560 432 420 392C280 352 120 332 -200 372Z"/>
+                </g>
+              </mask>
+            </defs>
+            <g class="dh-wave-scene">
+              <g transform="translate(0 100)">
+                <rect class="dh-wave-foam" width="1280" height="520" mask="url(#dhw-foam-mask)"/>
+              </g>
+            </g>
+          </svg>
+          <svg class="dh-wave-art dh-wave-tide" viewBox="0 0 1280 620" preserveAspectRatio="xMidYMin slice" fill="none" aria-hidden="true" focusable="false">
+            <g class="dh-wave-scene">
+              <g transform="translate(0 100)">
+                <rect width="1280" height="520" fill="url(#dhw-sea)" mask="url(#dhw-sea-mask)"/>
+                <g transform="translate(0 40)">
+                  <path filter="url(#dhw-soft)" fill="url(#dhw-sea)" d="M-200 -180H1480V140C1380 105 1150 90 1040 140C960 180 940 220 860 240C700 285 560 290 420 250C280 210 120 190 -200 230Z"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="dh-wave-content wrap">
+        <div class="location"><svg><use href="#pin"/></svg>Trivandrum, India<span aria-hidden="true"></span><time id="clock">IST</time></div>
+        <h1 id="name">Sidharth S</h1>
+        <p>I study data science and build <span class="keep">full-stack</span> web apps with Python and React.</p>
+        <div class="socials">
+          <a href="https://github.com/ZID2005" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/sidharth-s-5a5801267/" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+          <a href="https://x.com/Z_i_d_2005" target="_blank" rel="noopener noreferrer" aria-label="Twitter (X), @Z_i_d_2005" title="@Z_i_d_2005 on X"><svg aria-hidden="true"><use href="#x-social"/></svg>Twitter</a>
+          <a href="mailto:sidharthsalini2005@gmail.com"><svg><use href="#mail"/></svg>Email</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="block wrap" aria-labelledby="project-heading">
+      <div class="section-head">
+        <h2 id="project-heading">Selected projects</h2>
+        <div class="layout" role="group" aria-label="Project layout">
+          <button aria-pressed="true" aria-label="List view" title="List view" data-mode="list"><svg><use href="#list"/></svg></button>
+          <button aria-pressed="false" aria-label="Grid view" title="Grid view" data-mode="grid"><svg><use href="#grid"/></svg></button>
+        </div>
+      </div>
+      <div class="projects">
+        <details class="project">
+          <summary>
+            <span class="art radar" aria-hidden="true">
+              <svg viewBox="0 0 160 100">
+                <g opacity=".33" stroke-width=".8"><circle cx="80" cy="50" r="17"/><circle cx="80" cy="50" r="33"/><circle cx="80" cy="50" r="49"/><circle cx="80" cy="50" r="65"/><path d="M0 50h160M80 0v100M30 0l100 100M130 0 30 100"/></g>
+                <path fill="currentColor" opacity=".17" stroke="none" d="M80 50 80 1a49 49 0 0 1 42 24Z"/>
+                <path d="M80 50l42-25" stroke-width="2.4"/>
+                <g fill="currentColor" stroke="none"><circle cx="80" cy="50" r="3.8"/><circle cx="55" cy="71" r="3"/><circle cx="120" cy="77" r="2.5"/><circle cx="38" cy="28" r="2"/><circle cx="103" cy="27" r="3.5"/></g>
+                <circle cx="103" cy="27" r="7.5" opacity=".85" stroke-width="1.2"/>
+              </svg>
+            </span>
+            <span class="project-title"><strong>SignalRadar</strong><span>Finding buying intent in Reddit discussions</span></span>
+            <span class="expand" aria-hidden="true"><span>View</span><span>Close</span></span>
+          </summary>
+          <div class="detail">
+            <p>I built an RSS pipeline that collects Reddit posts and uses Groq to score buying intent. The dashboard puts likely buyers’ posts first. I also built the subscription system and automated lead qualification.</p>
+            <div class="meta"><span>Python, React, TypeScript, Supabase</span><a href="https://github.com/ZID2005/reddit-intent-leads" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>Source code</a></div>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="art leaf" aria-hidden="true">
+              <svg viewBox="0 0 160 100">
+                <g opacity=".26" stroke-width="1"><circle cx="80" cy="50" r="58"/><circle cx="80" cy="50" r="42"/><path d="M9 50h18m106 0h18"/></g>
+                <circle cx="80" cy="50" r="34" stroke-width="2" stroke-dasharray="1 5.1" opacity=".6"/>
+                <path d="M80 16a34 34 0 0 1 30 50" stroke-width="4" stroke="#d2f4a7"/>
+                <path fill="currentColor" stroke="none" d="M62 60Q52 30 102 29Q105 74 69 66Q80 53 92 40Q71 53 62 70Q57 71 58 67Z"/>
+                <path d="M13 43v14m134-14v14" stroke-width="1.5" opacity=".5"/>
+              </svg>
+            </span>
+            <span class="project-title"><strong>Ingrelyze</strong><span>Nutrition analysis and weekly reports from meal logs</span></span>
+            <span class="expand" aria-hidden="true"><span>View</span><span>Close</span></span>
+          </summary>
+          <div class="detail">
+            <p>I coordinated a team of five, divided up the work and integrated a random forest model using scikit-learn. The app turns meal descriptions into daily nutrition estimates and weekly reports.</p>
+            <div class="meta"><span>React, FastAPI, scikit-learn, Firebase</span><a href="https://github.com/ZID2005/Ingrelyze" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>Source code</a></div>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="art bill" aria-hidden="true">
+              <svg viewBox="0 0 160 100">
+                <g opacity=".29" stroke-width=".9"><path d="M5 91 80 9l75 82ZM5 70h150M5 84h150M25 9h110M80 0v100" stroke-dasharray="3 4"/><circle cx="80" cy="50" r="41"/></g>
+                <path d="M45 40 80 20l35 20H45ZM48 72h64M43 79h74M55 47v18m12.5-18v18M80 47v18m12.5-18v18M105 47v18" stroke-width="3.6"/>
+                <circle cx="80" cy="32" r="2.8" stroke="none" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="project-title"><strong>Legislative Intelligence</strong><span>Mapping Indian legislation to the industries it affects</span></span>
+            <span class="expand" aria-hidden="true"><span>View</span><span>Close</span></span>
+          </summary>
+          <div class="detail">
+            <p>This project extracts provisions from Indian bills and links them to business sectors. I use language models to represent the text, then compare policy changes with historical market data in a Streamlit dashboard.</p>
+            <div class="meta"><span>Python, FinBERT, LightGBM, Streamlit</span><a href="https://github.com/ZID2005/Legislative-Bill" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>Source code</a></div>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="art sound" aria-hidden="true">
+              <svg viewBox="0 0 160 100">
+                <path d="M0 50h160M0 26h160M0 74h160" stroke-dasharray="1 4" stroke-width="1" opacity=".45"/>
+                <path d="M5 49v2 M10 48v4 M15 46v8 M20 42v16 M25 44v12 M30 38v24 M35 27v46 M40 38v24 M45 42v16 M50 36v28 M55 44v12 M60 37v26 M65 25v50 M70 32v36 M75 18v64 M80 12v76 M85 26v48 M90 38v24 M95 44v12 M100 38v24 M105 26v48 M110 32v36 M115 42v16 M120 46v8 M125 40v20 M130 44v12 M135 38v24 M140 44v12 M145 46v8 M150 48v4 M155 49v2" stroke-width="2.8"/>
+              </svg>
+            </span>
+            <span class="project-title"><strong>SoundWave</strong><span>An audio storefront with a custom amplifier builder</span></span>
+            <span class="expand" aria-hidden="true"><span>View</span><span>Close</span></span>
+          </summary>
+          <div class="detail">
+            <p>I built and deployed SoundWave on Vercel in two weeks. Customers can configure an amplifier, save the build to their account and ask about it by WhatsApp or email. I also built the shop’s admin panel.</p>
+            <div class="meta"><span>TypeScript, React, Tailwind CSS, Firebase</span><a href="https://github.com/ZID2005/SoundWave" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>Source code</a></div>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="art ledger" aria-hidden="true">
+              <svg viewBox="0 0 160 100">
+                <g opacity=".3" stroke-width="1"><path d="M0 20h160M0 35h160M0 50h160M0 65h160M0 80h160M22 0v100M138 0v100"/></g>
+                <g transform="rotate(-9 80 50)"><rect x="57" y="17" width="46" height="66" rx="4" fill="#a55225" stroke-width="3"/>
+                <path d="M69 17v66M77 31h18M77 40h12M54 30h6m-6 13h6m-6 14h6m-6 13h6" stroke-width="2.5"/>
+                <circle cx="97" cy="70" r="15" fill="#ffe2a8" stroke-width="2"/><path d="m90 70 5 5 9-10" stroke="#a55225" stroke-width="3.3"/></g>
+              </svg>
+            </span>
+            <span class="project-title"><strong>Temple Accounts</strong><span>Receipts, expenses and bookkeeping for temple offices</span></span>
+            <span class="expand" aria-hidden="true"><span>View</span><span>Close</span></span>
+          </summary>
+          <div class="detail">
+            <p>I designed and developed this accounting system independently. Staff can issue numbered receipts, categorise income and expenses, and reconcile the cash book and bank book.</p>
+            <div class="meta"><span>JavaScript, HTML, Firestore</span><a href="https://github.com/ZID2005/Temple" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>Source code</a></div>
+          </div>
+        </details>
+      </div>
+      <div class="gallery" hidden></div>
+      <dialog aria-labelledby="dialog-name" id="project-dialog">
+        <button type="button" class="dismiss" aria-label="Close project" autofocus>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+        <div class="dialog-body"><h2 id="dialog-name"></h2></div>
+      </dialog>
+    </section>
+
+    <section class="block wrap" id="experience" aria-labelledby="exp-heading">
+      <div class="section-head"><h2 id="exp-heading">Experience</h2></div>
+      <dl class="roles frame">
+        <div><dt>Retechnox <span>· Protonix Technology LLP</span></dt><dd>AML &amp; Data Science Intern</dd>
+          <dd>During a two-week internship, I prepared transaction data for anti-money laundering checks and used machine learning to flag unusual patterns.</dd></div>
+        <div><dt>Alpha Innovation</dt><dd>Machine Learning Intern</dd>
+          <dd>I cleaned data, trained predictive models and compared their performance on business datasets.</dd></div>
+        <div><dt>Scope India</dt><dd>Big Data &amp; Data Analytics Intern</dd>
+          <dd>I analysed structured and unstructured data and helped the team improve its reporting workflow.</dd></div>
+      </dl>
+    </section>
+
+    <section class="block wrap" id="activity" aria-labelledby="activity-heading">
+      <div class="section-head">
+        <h2 id="activity-heading">GitHub activity</h2>
+        <a class="handle" href="https://github.com/ZID2005" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg>@ZID2005</a>
+      </div>
+      <figure class="frame" aria-labelledby="contributions">
+        <div id="calendar" aria-label="Daily GitHub contributions"></div>
+        <figcaption>
+          <div class="activity-info">
+            <div id="contributions"><strong>90 contributions</strong> in the last year</div>
+            <div class="activity-check">
+              <span id="activity-status" role="status">Saved through 20 Dec 2026</span>
+              <button id="refresh-activity" type="button" aria-label="Refresh GitHub activity" title="Refresh GitHub activity">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11A8.5 8.5 0 1 0 18 18M20.5 4.5V11H14"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="scale" aria-hidden="true">Less<i></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i>More</div>
+        </figcaption>
+        <div id="tooltip" role="tooltip" hidden></div>
+      </figure>
+    </section>
+
+    <section class="block wrap" id="about" aria-labelledby="about-heading">
+      <div class="section-head"><h2 id="about-heading">About me</h2></div>
+      <div class="bio frame">
+        <p>I study computer science in Thiruvananthapuram, Kerala. At college, I co-founded <strong>Dzypher</strong>, our data science students’ association.</p>
+        <p>As an event coordinator, I helped plan <strong>YUKTI</strong> and <strong>VORTIX ’26</strong>. I worked on event design, coordinated sponsorships and led the analytics work.</p>
+        <div class="education">
+          <h3>B.Tech in Computer Science and Engineering (Data Science)</h3>
+          <p>St. Thomas Institute for Science and Technology</p>
+          <div class="academic-record"><span>2023 – 2027</span><span>CGPA 8.5/10</span>
+            <a href="certificates.html">View certificates <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block wrap" id="stack" aria-labelledby="stack-heading">
+      <div class="section-head">
+        <h2 id="stack-heading">Tech stack</h2>
+        <button class="stack-toggle" aria-controls="technologies" aria-label="Pause and show all technologies" title="Pause and show all technologies" hidden>
+          <svg aria-hidden="true" class="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="2.8"/></svg>
+          <svg aria-hidden="true" class="play" viewBox="0 0 24 24"><path d="M7 5 18 12 7 19Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="stack-panel frame" id="technologies">
+        <div class="stack-window">
+          <div class="track">
+            <ul aria-label="Data science and machine learning">
+              <li>Python</li><li>SQL</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li>
+              <li>Matplotlib</li><li>Streamlit</li><li>LightGBM</li><li>FinBERT</li>
+            </ul>
+          </div>
+          <div class="track">
+            <ul aria-label="Web development and databases">
+              <li>React</li><li>TypeScript</li><li>Next.js</li><li>FastAPI</li><li>MySQL</li>
+              <li>Supabase</li><li>Firebase</li><li>Tailwind CSS</li><li>JavaScript</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block wrap contact" id="contact" aria-labelledby="contact-heading">
+      <div class="section-head"><h2 id="contact-heading">Get in touch</h2></div>
+      <p>I’m looking for internships in data science, analytics and machine learning.</p>
+      <div class="email-line"><a href="mailto:sidharthsalini2005@gmail.com">sidharthsalini2005@gmail.com</a><button class="copy" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button><span role="status"></span></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Sidharth S</span>
+    <div><a href="https://github.com/ZID2005" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/sidharth-s-5a5801267/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://x.com/Z_i_d_2005" target="_blank" rel="noopener noreferrer" aria-label="Twitter (X), @Z_i_d_2005">Twitter</a><a href="#home">Back to top</a></div>
+  </footer>
+</body>
+</html>

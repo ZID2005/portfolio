@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+dist/
+coverage/
+.env
+.env.*
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
