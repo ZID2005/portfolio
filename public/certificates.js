@@ -25,6 +25,14 @@
         d='M202 -7C264 57 421 53 383 147S279 164 261 267S132 334 91 277S139 208 76 151S125 -88 202 -7Z';
         path.setAttribute('transform','translate(218 153) rotate('+(i*1.15)+') scale('+(1.43-t*1.3)+') translate(-218 -153)');
         path.setAttribute('vector-effect','non-scaling-stroke');
+      }else if(kind==='aws'){
+        d='M92 208 C92 168 126 142 162 150 C174 108 236 96 264 132 C306 120 344 154 330 190 C354 216 330 250 288 246 H138 C100 246 80 226 92 208Z';
+        path.setAttribute('transform','translate(226 188) rotate('+(i*1.7)+') scale('+(1.22-t*.74)+') translate(-226 -188)');
+        path.setAttribute('vector-effect','non-scaling-stroke');
+      }else if(kind==='anthropic'){
+        d='M168 22 L196 128 L302 156 L196 184 L168 290 L140 184 L34 156 L140 128Z';
+        path.setAttribute('transform','translate(176 164) rotate('+(i*2.6)+') scale('+(1.2-t*.74)+') translate(-176 -164)');
+        path.setAttribute('vector-effect','non-scaling-stroke');
       }else{
         d='M62 99 Q65 77 94 77 H348 Q375 77 375 99 V240 Q375 265 348 265 H94 Q62 265 62 240Z';
         path.setAttribute('transform','translate(222 171) rotate('+(i*2.4)+') scale('+(1.15-t*.76)+') translate(-222 -171)');
