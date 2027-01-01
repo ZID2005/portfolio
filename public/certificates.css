@@ -5,10 +5,14 @@
 .jade{--tone:#107454}
 .plum{--tone:#7752a5}
 .amber{--tone:#a64a16}
+.copper{--tone:#c05612}
+.clay{--tone:#b45a3c}
 [data-theme=dark] .blue{--tone:#87adff}
 [data-theme=dark] .jade{--tone:#76dcb7}
 [data-theme=dark] .plum{--tone:#c5a6fe}
 [data-theme=dark] .amber{--tone:#ffac79}
+[data-theme=dark] .copper{--tone:#ffb15a}
+[data-theme=dark] .clay{--tone:#f0a48a}
 .deck{display:grid;isolation:isolate;position:relative;perspective:1100px;gap:1rem}
 .record,.ready .deck::before,.ready .deck::after{border:1px solid var(--edge);background:var(--paper);border-radius:1.15rem;box-shadow:0 2px 4px #211b1008}
 .ready .deck{gap:0}
